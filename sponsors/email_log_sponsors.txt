@@ -1,0 +1,12 @@
+2026-03-16 20:24:09,536 - INFO - SUCCESS: Kathuriaabhyas0@gmail.com
+2026-03-16 20:24:27,353 - INFO - SUCCESS: ritikamenon2222@gmail.com
+2026-03-16 20:31:35,085 - INFO - SUCCESS: Kathuriaabhyas0@gmail.com
+2026-03-16 20:32:07,218 - INFO - SUCCESS: ritikamenon2222@gmail.com
+2026-03-16 20:48:23,719 - INFO - SUCCESS: Kathuriaabhyas0@gmail.com
+2026-03-16 20:48:23,738 - ERROR - FAILED: Kathuriaabhyas0@gmail.com - [Errno 13] Permission denied: 'recipients_sponsors.xlsx'
+2026-03-16 20:48:55,775 - INFO - SUCCESS: ritikamenon2222@gmail.com
+2026-03-16 20:48:55,778 - ERROR - FAILED: ritikamenon2222@gmail.com - [Errno 13] Permission denied: 'recipients_sponsors.xlsx'
+2026-03-16 20:50:33,459 - INFO - SUCCESS: Kathuriaabhyas0@gmail.com
+2026-03-16 20:51:12,985 - INFO - SUCCESS: ritikamenon2222@gmail.com
+2026-03-16 21:25:00,453 - INFO - SUCCESS: Kathuriaabhyas@gmail.com
+2026-03-16 21:25:31,182 - INFO - SUCCESS: ritikamenon2222@gmail.com

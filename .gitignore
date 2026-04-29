@@ -1,0 +1,15 @@
+# Environment variables
+.env
+
+# Logs
+email_log.txt
+__pycache__/
+*.pyc
+
+# Excel/PDF files (add to git only if safe)
+recipients.xlsx
+fest_brochure.pdf
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,4 @@
+RIGHT CLICK
+OPEN IN TERMINAL
+TYPE python bulk_email_sender.py
+AND BOOM! ALL SET

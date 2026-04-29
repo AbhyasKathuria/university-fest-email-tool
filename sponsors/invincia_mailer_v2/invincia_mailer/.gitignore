@@ -1,0 +1,23 @@
+# Environment variables - NEVER commit this
+.env
+
+# Logs
+email_log_vendors.txt
+email_log_sponsors.txt
+
+# Cache
+__pycache__/
+*.pyc
+
+# Excel files (contain private recipient data)
+recipients_vendors.xlsx
+recipients_sponsors.xlsx
+
+# PDF attachments
+Invincia_2026_Stalls.pdf
+Invincia_2026_Sponsorship.pdf
+fest_brochure.pdf
+
+# IDE
+.vscode/
+.idea/
